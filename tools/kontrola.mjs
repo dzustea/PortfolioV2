@@ -42,6 +42,8 @@ const overOdkaz = (kde, odkaz, zaklad = '') => {
   if (!odkaz || /^(https?:|mailto:|tel:|data:|#|\/\/|javascript:)/i.test(odkaz)) return;
   const bez = decodeURI(odkaz.split(/[?#]/)[0]);
   if (!bez || bez === '/') return;
+  // /_vercel/… dodává Vercel sám (Web Analytics), v repu není.
+  if (bez.startsWith('/_vercel/')) return;
   const rel = path.posix.normalize(bez.startsWith('/') ? bez.slice(1) : path.posix.join(zaklad, bez));
   if (rel.startsWith('..')) return chyba(kde, `odkaz míří mimo web: ${odkaz}`);
   if (!existuje(rel)) return chyba(kde, `chybí soubor ${rel} (odkaz "${odkaz}")`);

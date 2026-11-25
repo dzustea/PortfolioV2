@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
 <title>Ochrana osobních údajů — Filip Lochman</title>
-<meta name="description" content="Co se stane s údaji, které vyplníte do formuláře na filiplochman.cz. Žádné cookies, žádné měření, žádné předávání dál."/>
+<meta name="description" content="Co se stane s údaji, které vyplníte do formuláře na filiplochman.cz. Žádné cookies, jen anonymní počet návštěv, žádné předávání dál."/>
 <meta name="author" content="Filip Lochman"/>
 <meta name="robots" content="index, follow"/>
 <meta name="theme-color" content="#0b0b0c"/>
@@ -23,7 +23,7 @@
 <meta property="og:locale" content="cs_CZ"/>
 <meta property="og:url" content="https://www.filiplochman.cz/soukromi.html"/>
 <meta property="og:title" content="Ochrana osobních údajů — Filip Lochman"/>
-<meta property="og:description" content="Co se stane s údaji, které vyplníte do formuláře. Žádné cookies, žádné měření."/>
+<meta property="og:description" content="Co se stane s údaji, které vyplníte do formuláře. Žádné cookies, jen anonymní počet návštěv."/>
 
 <link rel="stylesheet" href="css/style.css"/>
 </head>
@@ -64,12 +64,19 @@
   </section>
 
   <section>
-    <h2>Žádné cookies, žádné měření</h2>
+    <h2>Žádné cookies, jen anonymní počet návštěv</h2>
     <p>
-      Tenhle web neukládá do vašeho prohlížeče nic. Žádné cookies, žádné úložiště,
-      žádný Google Analytics ani jiné měření, žádné sledovací skripty, žádná
-      reklamní síť, žádné vložené přehrávače nebo mapy z cizích služeb. Proto
-      tu na vás také nevyskakuje žádná lišta se souhlasem: není k čemu ho dávat.
+      Tenhle web neukládá do vašeho prohlížeče žádné cookies. Žádný Google
+      Analytics, žádná reklamní síť, žádné vložené přehrávače nebo mapy
+      z cizích služeb.
+    </p>
+    <p>
+      Kolik lidí web navštíví, počítá Vercel Web Analytics. Zaznamená se
+      zobrazená stránka, odkud jste přišli, země a typ zařízení a prohlížeče.
+      Návštěvy se rozlišují podle otisku z údajů o požadavku, který se po
+      24 hodinách zahodí, takže vás nástroj nepozná napříč dny ani weby.
+      Vidím jen souhrnná čísla, ne konkrétní lidi. Skript se načítá z téhle
+      domény, nikam jinam se kvůli němu nehlásíte.
     </p>
     <p>
       Písma jsou uložená přímo na téhle doméně, takže se při načtení stránky
@@ -100,7 +107,8 @@
         <b>Vercel, Inc.</b> (USA) &mdash; hostuje tenhle web. V provozních záznamech
         serveru se krátce drží běžné údaje o požadavku včetně IP adresy. Je to
         technická nutnost provozu, ke mně se tyhle záznamy nedostávají v podobě,
-        ze které bych vás poznal.
+        ze které bych vás poznal. Zajišťuje i anonymní počítání návštěv popsané
+        výš.
       </li>
       <li>
         <b>Google</b> &mdash; u něj mám schránku, do které zpráva nakonec dorazí.
@@ -155,7 +163,7 @@
     </p>
   </section>
 
-  <p class="doc-datum">Platí od 25. 9. 2026.</p>
+  <p class="doc-datum">Platí od 25. 11. 2026.</p>
 
 </main>
 
@@ -167,5 +175,6 @@
   </div>
 </footer>
 
+<script src="/_vercel/insights/script.js" defer></script>
 </body>
 </html>
