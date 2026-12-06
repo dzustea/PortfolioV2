@@ -45,6 +45,7 @@ const weby = [
   ['svacinar', 'https://www.tadysvacinar.cz/', 2400, false],
   ['loremasters', 'https://loremasters.vercel.app/', 1500, false],
   ['natte', 'https://natte-visstick.vercel.app/', 2000, true],
+  ['ubrousek', 'https://www.ubrousku.cz/', 750, false],
 ];
 
 // Weby, jejichž adresa nesmí být ve veřejném repu (zatím nezveřejněné
